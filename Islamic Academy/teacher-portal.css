@@ -1,0 +1,302 @@
+
+/* An-Nibrās Teacher Portal and class-progress additions */
+
+.teacher-admin-section,
+#teacher-portal .info-card,
+.class-progress-panel {
+  margin-top: 24px;
+  padding: 22px;
+  border: 1px solid #cbdcf2;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(35, 62, 120, .06);
+}
+
+/* TEACHER PORTAL WELCOME GREETING */
+#teacher-portal h2,
+#teacher-portal .teacher-welcome,
+#teacher-portal .welcome-message {
+  color: #ffffff !important;
+}
+
+.teacher-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+  align-items: end;
+}
+
+.teacher-form-grid label,
+#classProgressForm label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #26366b;
+  font-weight: 600;
+}
+
+.teacher-form-grid input,
+.teacher-form-grid select,
+#classProgressForm input,
+#classProgressForm textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #b9cce8;
+  border-radius: 8px;
+  background: #fff;
+  color: #202b45;
+  font: inherit;
+}
+
+#classProgressForm {
+  display: grid;
+  gap: 11px;
+}
+
+.teacher-assignment-card,
+.class-progress-card {
+  margin: 14px 0;
+  padding: 17px;
+  border: 1px solid #d4e1f3;
+  border-left: 4px solid #393b91;
+  border-radius: 10px;
+  background: #fafdff;
+}
+
+.teacher-assignment-card h4,
+.class-progress-card h4 {
+  margin: 0 0 8px;
+  color: #30377f;
+}
+
+.class-progress-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.class-progress-kicker {
+  color: #60708e;
+  font-size: .82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.class-progress-top strong {
+  color: #1683a8;
+  font-size: 1.25rem;
+}
+
+.class-progress-track {
+  width: 100%;
+  height: 11px;
+  margin: 12px 0;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #e5edf8;
+}
+
+.class-progress-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #393b91, #159fc5);
+}
+
+.class-progress-card p {
+  margin: 7px 0;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+#teacherAssignedClasses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 600px) {
+  .teacher-admin-section,
+  #teacher-portal .info-card,
+  .class-progress-panel {
+    padding: 15px;
+  }
+
+  .teacher-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* REDUCE TEACHER PORTAL LOGO SIZE */
+
+.teacher-dashboard-logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  padding: 5px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+/* MAKE ALL BRAND TEXT WHITE */
+
+.teacher-welcome-brand .welcome-brand-text h2,
+.teacher-welcome-brand .welcome-brand-text p,
+.teacher-welcome-brand .welcome-brand-text span {
+  color: #ffffff !important;
+}
+
+/* KEEP GREETING WHITE */
+
+#teacher-portal .teacher-dashboard-welcome .welcome-message h1,
+#teacher-portal .teacher-dashboard-welcome .welcome-message p {
+  color: #ffffff !important;
+}
+
+/* MATCH TEACHER BRAND ARRANGEMENT WITH ADMIN PORTAL */
+
+#teacher-portal .teacher-dashboard-welcome {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 36px;
+}
+
+/* LOGO AND MADRASAH NAME SIDE BY SIDE */
+
+#teacher-portal .teacher-welcome-brand {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start;
+  gap: 18px;
+  width: 100%;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* SMALLER LOGO */
+
+#teacher-portal .teacher-dashboard-logo {
+  display: block;
+  flex: 0 0 65px;
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  padding: 5px;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+/* BRAND TEXT */
+
+#teacher-portal .teacher-welcome-brand .welcome-brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+#teacher-portal .teacher-welcome-brand .welcome-brand-text h2 {
+  margin: 0 0 8px;
+  color: #ffffff !important;
+  font-size: 1.55rem;
+  font-weight: 800;
+}
+
+#teacher-portal .teacher-welcome-brand .welcome-brand-text p,
+#teacher-portal .teacher-welcome-brand .welcome-brand-text span {
+  color: #ffffff !important;
+}
+
+#teacher-portal .teacher-welcome-brand .welcome-brand-text p {
+  margin: 0 0 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+#teacher-portal .teacher-welcome-brand .welcome-brand-text span {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* GREETING BELOW THE DIVIDER */
+
+#teacher-portal .teacher-dashboard-welcome .welcome-message {
+  display: block;
+  width: 100%;
+}
+
+#teacher-portal .teacher-dashboard-welcome .welcome-message h1,
+#teacher-portal .teacher-dashboard-welcome .welcome-message p {
+  color: #ffffff !important;
+}
+
+@media (max-width: 600px) {
+  #teacher-portal .teacher-dashboard-welcome {
+    padding: 22px;
+  }
+
+  #teacher-portal .teacher-dashboard-logo {
+    flex-basis: 55px;
+    width: 55px;
+    height: 55px;
+  }
+
+  #teacher-portal .teacher-welcome-brand .welcome-brand-text h2 {
+    font-size: 1.1rem;
+  }
+}
+
+/* REDUCE TEACHER DASHBOARD WELCOME SECTION SIZE */
+
+#teacher-portal .teacher-dashboard-welcome {
+  padding: 22px 30px !important;
+  gap: 16px !important;
+  margin: 18px 0 25px !important;
+  border-radius: 16px;
+}
+
+/* REDUCE LOGO SIZE */
+
+#teacher-portal .teacher-dashboard-logo {
+  width: 55px !important;
+  height: 55px !important;
+  flex-basis: 55px !important;
+}
+
+/* REDUCE BRAND HEADING */
+
+#teacher-portal .teacher-welcome-brand .welcome-brand-text h2 {
+  font-size: 1.25rem !important;
+  margin-bottom: 5px !important;
+}
+
+#teacher-portal .teacher-welcome-brand .welcome-brand-text p {
+  font-size: 0.85rem !important;
+  margin-bottom: 6px !important;
+}
+
+#teacher-portal .teacher-welcome-brand .welcome-brand-text span {
+  font-size: 0.7rem !important;
+}
+
+/* REDUCE GREETING SIZE */
+
+#teacher-portal .teacher-dashboard-welcome .welcome-message h1 {
+  font-size: 1.7rem !important;
+  margin-bottom: 8px !important;
+}
+
+#teacher-portal .teacher-dashboard-welcome .welcome-message p {
+  font-size: 0.95rem !important;
+}
+
+/* REDUCE DIVIDER SPACING */
+
+#teacher-portal .teacher-welcome-brand {
+  padding-bottom: 15px !important;
+}

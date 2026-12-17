@@ -1,0 +1,3061 @@
+
+/* =========================================
+   AN-NIBRĀS ONLINE MADRASAH
+   COMPLETE WEBSITE STYLESHEET
+   Royal Blue • Sky Blue • Cyan • White
+========================================= */
+
+
+/* =========================================
+   1. GENERAL SETTINGS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --royal-blue: #393B91;
+    --cyan: #159FC5;
+    --sky-blue: #BDEBFA;
+    --white: #FFFFFF;
+    --light-bg: #f4f8fb;
+    --border: #e1e8ef;
+    --text: #334155;
+    --muted: #64748b;
+    --red: #b42318;
+    --red-hover: #8f1c13;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--light-bg);
+    color: var(--text);
+    padding-left: 250px;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   2. SIDEBAR
+========================================= */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100vh;
+    background: var(--royal-blue);
+    padding: 25px 15px;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+.sidebar-logo {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.sidebar-logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.sidebar-logo h2 {
+    color: var(--white);
+    font-size: 14px;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+.sidebar nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar nav ul li a {
+    display: block;
+    padding: 12px 10px;
+    margin: 5px 0;
+    border-radius: 6px;
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.sidebar nav ul li a:hover,
+.sidebar nav ul li a.active {
+    background: var(--sky-blue);
+    color: var(--royal-blue);
+}
+
+
+/* =========================================
+   3. MAIN CONTENT AND PAGES
+========================================= */
+
+.main-content {
+    padding: 35px;
+    min-height: 100vh;
+}
+
+.page {
+    display: none;
+    max-width: 1100px;
+    margin: auto;
+    background: var(--white);
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.page.active {
+    display: block;
+}
+
+.page h1 {
+    color: var(--royal-blue);
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.page h2 {
+    color: var(--royal-blue);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.page h3 {
+    color: var(--royal-blue);
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.page p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+
+/* =========================================
+   4. HOME PAGE
+========================================= */
+
+.welcome-section {
+    text-align: center;
+    padding: 60px 15px;
+}
+
+.academy-logo {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.welcome-section h1 {
+    font-size: 30px;
+    color: var(--royal-blue);
+}
+
+
+/* =========================================
+   5. INFORMATION AND FEATURE CARDS
+========================================= */
+
+.info-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px;
+    margin: 20px 0;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+
+/* =========================================
+   6. BUTTONS
+========================================= */
+
+.primary-btn {
+    display: inline-block;
+    background: linear-gradient(120deg, var(--royal-blue), var(--cyan));
+    color: var(--white);
+    border: none;
+    border-radius: 7px;
+    padding: 12px 18px;
+    text-decoration: none;
+    font-size: 13px;
+    cursor: pointer;
+    margin: 5px 5px 5px 0;
+    transition: 0.2s ease;
+}
+
+.primary-btn:hover {
+    background: var(--royal-blue);
+    color: var(--white);
+}
+
+.registration-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+
+/* =========================================
+   7. REGISTRATION FORM
+========================================= */
+
+.student-form {
+    background: #f7f9fc;
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    margin-top: 25px;
+}
+
+.student-form label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 15px 0 7px;
+}
+
+.student-form input,
+.student-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd4df;
+    border-radius: 6px;
+    font-size: 13px;
+    background: white;
+}
+
+.student-form input:focus,
+.student-form select:focus {
+    outline: none;
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 3px rgba(21, 159, 197, 0.12);
+}
+
+.student-form button {
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   8. GENERAL TABLE DESIGN
+========================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin: 20px 0;
+    border-radius: 7px;
+    overflow: hidden;
+    font-size: 13px;
+}
+
+table thead {
+    background: var(--royal-blue);
+    color: #ffffff;
+}
+
+table th {
+    background: var(--royal-blue);
+    color: #ffffff;
+    padding: 13px 12px;
+    text-align: left;
+    font-weight: 600;
+    border: 1px solid var(--royal-blue);
+}
+
+table td {
+    padding: 12px;
+    border: 1px solid #e0e5ed;
+    color: #333333;
+    vertical-align: top;
+}
+
+table tbody tr:nth-child(even) {
+    background: #f0f8fc;
+}
+
+table tbody tr:hover {
+    background: #e4f5fb;
+}
+
+
+/* =========================================
+   9. SHARED PORTAL HEADINGS
+========================================= */
+
+.portal-heading {
+    margin-bottom: 28px;
+    padding: 10px 0 20px;
+}
+
+.portal-label {
+    color: var(--cyan);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.portal-heading h1 {
+    color: var(--royal-blue);
+    margin: 10px 0;
+}
+
+.portal-heading p {
+    color: var(--muted);
+}
+
+
+/* =========================================
+   10. SHARED DASHBOARD WELCOME PANEL
+========================================= */
+
+.dashboard-welcome {
+    background: linear-gradient(120deg, var(--royal-blue), var(--cyan));
+    color: #ffffff;
+    padding: 28px;
+    border-radius: 14px;
+    margin: 25px 0;
+    box-shadow: 0 6px 20px rgba(57, 59, 145, 0.12);
+}
+
+.dashboard-welcome span {
+    color: var(--sky-blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.dashboard-welcome h2 {
+    color: #ffffff;
+    font-size: 23px;
+    line-height: 1.4;
+    margin: 12px 0;
+}
+
+.dashboard-welcome p {
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   11. SHARED DASHBOARD CARDS
+========================================= */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.dashboard-card {
+    background: #ffffff;
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+    transition: 0.2s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--cyan);
+    box-shadow: 0 7px 18px rgba(57, 59, 145, 0.08);
+}
+
+.dashboard-icon {
+    font-size: 24px;
+}
+
+.dashboard-card h3 {
+    color: var(--royal-blue);
+    margin: 12px 0 7px;
+    font-size: 16px;
+}
+
+.dashboard-card p {
+    color: var(--cyan);
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   12. SHARED PROFILE AND INFORMATION CARDS
+========================================= */
+
+.profile-card {
+    border-top: 4px solid var(--cyan);
+}
+
+.profile-card h3,
+.info-card h3 {
+    color: var(--royal-blue);
+    margin-bottom: 15px;
+}
+
+.info-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--cyan);
+    border-radius: 12px;
+    padding: 23px;
+    margin: 20px 0;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.info-card p {
+    color: #475569;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   13. STUDENT PORTAL
+========================================= */
+
+#student {
+    background: #f3f6f9;
+}
+
+#student .portal-heading h1 {
+    color: var(--royal-blue);
+    font-size: 28px;
+}
+
+#student .portal-label {
+    color: var(--cyan);
+}
+
+
+/* STUDENT LOGIN */
+
+#studentLoginArea {
+    max-width: 480px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 5px 22px rgba(57, 59, 145, 0.07);
+}
+
+#studentLoginArea h3 {
+    color: var(--royal-blue);
+    margin-bottom: 22px;
+}
+
+#studentLoginForm label {
+    display: block;
+    margin: 14px 0 7px;
+    color: #334155;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+#studentLoginForm input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+}
+
+#studentLoginForm input:focus {
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 3px rgba(21, 159, 197, 0.12);
+}
+
+#studentLoginForm button {
+    width: 100%;
+    margin-top: 22px;
+    background: linear-gradient(120deg, var(--royal-blue), var(--cyan));
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    padding: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#studentLoginForm button:hover {
+    background: var(--royal-blue);
+}
+
+#loginMessage {
+    font-size: 13px;
+    color: var(--royal-blue);
+}
+
+
+/* STUDENT DASHBOARD */
+
+#studentDashboard {
+    width: 100%;
+}
+
+#studentDashboard .dashboard-welcome {
+    background: linear-gradient(120deg, var(--royal-blue), var(--cyan));
+}
+
+#studentDashboard .dashboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+#studentDashboard .info-card {
+    border-top: 3px solid var(--cyan);
+}
+
+#studentDashboard .info-card h3 {
+    color: var(--royal-blue);
+    font-size: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+#studentDashboard .info-card p {
+    color: #475569;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+
+/* STUDENT LOGOUT */
+
+#studentLogout {
+    background: var(--red) !important;
+    color: #ffffff !important;
+    margin-top: 15px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+#studentLogout:hover {
+    background: var(--red-hover) !important;
+}
+
+
+/* =========================================
+   14. PARENT PORTAL
+========================================= */
+
+#parent {
+    background: #f3f6f9;
+}
+
+#parent .portal-heading h1 {
+    color: var(--royal-blue);
+    font-size: 28px;
+}
+
+#parent .portal-label {
+    color: var(--cyan);
+}
+
+
+/* PARENT LOGIN */
+
+#parentLoginArea {
+    max-width: 480px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 5px 22px rgba(57, 59, 145, 0.07);
+}
+
+#parentLoginArea h3 {
+    color: var(--royal-blue);
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+#parentLoginForm label {
+    display: block;
+    margin: 14px 0 7px;
+    color: #334155;
+    font-weight: 600;
+}
+
+#parentLoginForm input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #ffffff;
+    font-size: 14px;
+}
+
+#parentLoginForm input:focus {
+    outline: none;
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 3px rgba(21, 159, 197, 0.12);
+}
+
+#parentLoginForm button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 13px;
+    background: linear-gradient(120deg, var(--royal-blue), var(--cyan));
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#parentLoginForm button:hover {
+    background: var(--royal-blue);
+}
+
+
+/* PARENT DASHBOARD */
+
+#parentDashboard {
+    width: 100%;
+}
+
+#parentDashboard .dashboard-welcome {
+    background: linear-gradient(120deg, var(--royal-blue), var(--cyan));
+}
+
+#parentDashboard .info-card {
+    border-top: 3px solid var(--cyan);
+}
+
+#parentDashboard .info-card h3 {
+    color: var(--royal-blue);
+    font-size: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+#parentDashboard .info-card p {
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+#parentDashboard .dashboard-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--cyan);
+    border-radius: 12px;
+    padding: 22px;
+}
+
+#parentDashboard .dashboard-card:hover {
+    border-color: var(--cyan);
+}
+
+
+/* PARENT LOGOUT */
+
+#parentLogout {
+    background: var(--red) !important;
+    color: #ffffff !important;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 25px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#parentLogout:hover {
+    background: var(--red-hover) !important;
+}
+
+
+/* =========================================
+   15. ADMIN PORTAL
+========================================= */
+
+#admin {
+    background: #f3f6f9;
+}
+
+#admin h1,
+#admin h2,
+#admin h3 {
+    color: var(--royal-blue);
+}
+
+#admin h1 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+#admin h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+
+/* ADMIN LOGIN */
+
+#adminLoginArea {
+    max-width: 470px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(57, 59, 145, 0.07);
+}
+
+#adminLoginArea h3 {
+    font-size: 21px;
+    color: var(--royal-blue);
+    margin-bottom: 22px;
+}
+
+#adminLoginForm label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: 600;
+    color: #334155;
+}
+
+#adminLoginForm input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d7dee8;
+    border-radius: 7px;
+    background: #f8fafc;
+    font-size: 14px;
+}
+
+#adminLoginForm input:focus {
+    outline: none;
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 3px rgba(21, 159, 197, 0.12);
+}
+
+#adminLoginForm button {
+    width: 100%;
+    margin-top: 22px;
+    background: linear-gradient(120deg, var(--royal-blue), var(--cyan));
+    color: #ffffff;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#adminLoginForm button:hover {
+    background: var(--royal-blue);
+}
+
+
+/* ADMIN DASHBOARD */
+
+#adminDashboard {
+    width: 100%;
+    font-size: 14px;
+}
+
+#adminDashboard > h2,
+#adminDashboard > h3 {
+    margin-top: 25px;
+}
+
+
+/* ADMIN WELCOME PANEL */
+
+#adminDashboard .dashboard-welcome {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 24px 28px;
+    margin: 20px 0 24px;
+    background: linear-gradient(120deg, var(--royal-blue), var(--cyan));
+    border-radius: 16px;
+    color: #ffffff;
+    box-shadow: 0 8px 22px rgba(57, 59, 145, 0.12);
+}
+
+#adminDashboard .admin-welcome-brand {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+    margin: 0;
+    padding: 0 0 17px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1.5;
+}
+
+#adminDashboard .admin-dashboard-logo {
+    display: block;
+    width: 65px;
+    height: 65px;
+    flex: 0 0 65px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#adminDashboard .admin-welcome-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    margin: 0;
+    padding: 0;
+}
+
+#adminDashboard .admin-dashboard-label {
+    display: block;
+    color: var(--sky-blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    line-height: 1.5;
+}
+
+#adminDashboard .admin-welcome-text h2 {
+    color: #ffffff;
+    font-size: 23px;
+    line-height: 1.3;
+    font-weight: 700;
+    margin: 0;
+}
+
+#adminDashboard .admin-welcome-text p {
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+/* ADMIN STATISTICS */
+
+#adminDashboard .dashboard-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin: 22px 0 30px;
+}
+
+#adminDashboard .dashboard-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 19px;
+    box-shadow: 0 4px 15px rgba(15, 35, 60, 0.04);
+}
+
+#adminDashboard .dashboard-card h3 {
+    color: var(--royal-blue);
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+#adminDashboard .dashboard-card p {
+    color: var(--cyan);
+    font-size: 24px;
+    font-weight: 700;
+}
+
+#adminDashboard .dashboard-card:hover {
+    border-color: var(--cyan);
+}
+
+
+/* ADMIN INFORMATION SECTIONS */
+
+#adminDashboard .info-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--cyan);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 22px 0;
+    box-shadow: 0 4px 15px rgba(15, 35, 60, 0.04);
+}
+
+#adminDashboard .info-card h3 {
+    color: var(--royal-blue);
+    font-size: 17px;
+    margin-bottom: 13px;
+}
+
+#adminDashboard .info-card p {
+    color: #475569;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* ADMIN SEARCH AND FORM FIELDS */
+
+#adminDashboard input,
+#adminDashboard select,
+#adminDashboard textarea {
+    max-width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #d7dee8;
+    border-radius: 7px;
+    background: #ffffff;
+    font-size: 13px;
+}
+
+#adminDashboard input:focus,
+#adminDashboard select:focus,
+#adminDashboard textarea:focus {
+    outline: none;
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 3px rgba(21, 159, 197, 0.12);
+}
+
+
+/* ADMIN TABLES */
+
+#adminDashboard table {
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    overflow: hidden;
+    font-size: 13px;
+}
+
+#adminDashboard table th {
+    background: var(--royal-blue);
+    color: #ffffff;
+    padding: 12px;
+    border: 1px solid var(--royal-blue);
+}
+
+#adminDashboard table td {
+    padding: 11px;
+    border-color: #edf0f4;
+}
+
+#adminDashboard table tbody tr:nth-child(even) {
+    background: #f0f8fc;
+}
+
+#adminDashboard table tbody tr:hover {
+    background: #e4f5fb;
+}
+
+
+/* ADMIN BUTTONS */
+
+#adminDashboard button,
+#adminDashboard .primary-btn {
+    background: linear-gradient(120deg, var(--royal-blue), var(--cyan));
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#adminDashboard button:hover,
+#adminDashboard .primary-btn:hover {
+    background: var(--royal-blue);
+    color: #ffffff;
+}
+
+
+/* ADMIN LOGOUT */
+
+#adminLogout {
+    background: var(--red) !important;
+    color: #ffffff !important;
+    padding: 12px 24px;
+    border-radius: 7px;
+}
+
+#adminLogout:hover {
+    background: var(--red-hover) !important;
+}
+
+
+/* ADMIN MESSAGES */
+
+#adminDashboard [role="status"] {
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   16. ACADEMIC RECORD FORM
+========================================= */
+
+#academicRecordForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#academicRecordForm label {
+    display: block;
+    font-weight: 600;
+    margin-top: 8px;
+    color: #334155;
+}
+
+#academicRecordForm input,
+#academicRecordForm select,
+#academicRecordForm textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d8dee8;
+    border-radius: 7px;
+    background: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+#academicRecordForm input:focus,
+#academicRecordForm select:focus,
+#academicRecordForm textarea:focus {
+    outline: none;
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 3px rgba(21, 159, 197, 0.1);
+}
+
+#academicRecordForm textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+#academicRecordForm button {
+    margin-top: 12px;
+    max-width: 250px;
+    background: linear-gradient(120deg, var(--royal-blue), var(--cyan));
+    color: #ffffff;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+#academicRecordForm button:hover {
+    background: var(--royal-blue);
+}
+
+#academicRecordMessage {
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   17. STUDENT AND PARENT ACADEMIC RECORDS
+========================================= */
+
+#academicRecordsTableBody {
+    background: #ffffff;
+}
+
+#studentAcademicRecords,
+#parentAcademicRecords {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 15px;
+    border-radius: 9px;
+}
+
+#studentAcademicRecords table,
+#parentAcademicRecords table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#studentAcademicRecords th,
+#parentAcademicRecords th {
+    background: var(--royal-blue);
+    color: #ffffff;
+    padding: 12px;
+}
+
+#studentAcademicRecords td,
+#parentAcademicRecords td {
+    padding: 12px;
+    border: 1px solid var(--border);
+}
+
+
+/* =========================================
+   18. ACADEMIC REPORT CARDS
+========================================= */
+
+.academic-record-card {
+    background: #ffffff !important;
+    border: 1px solid #dce5ef !important;
+    border-top: 3px solid var(--cyan) !important;
+    border-radius: 12px !important;
+    padding: 22px !important;
+    margin: 22px 0 !important;
+    box-shadow: 0 5px 18px rgba(57, 59, 145, 0.06);
+}
+
+.academic-record-card h3 {
+    color: var(--royal-blue) !important;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.academic-record-card h4 {
+    color: var(--royal-blue) !important;
+    margin: 18px 0 10px;
+}
+
+.academic-record-card > p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.academic-record-card table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 18px 0;
+}
+
+.academic-record-card table th {
+    background: var(--royal-blue) !important;
+    color: #ffffff !important;
+    padding: 12px;
+}
+
+.academic-record-card table td {
+    border: 1px solid var(--border);
+    padding: 11px;
+}
+
+.academic-record-card table tbody tr:nth-child(even) {
+    background: #f0f8fc;
+}
+
+.academic-record-card button {
+    background: var(--royal-blue) !important;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 18px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.academic-record-card button:hover {
+    background: var(--cyan) !important;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   19. PRINCIPAL'S REPORT DESIGN
+========================================= */
+
+.school-header {
+    text-align: center;
+    padding: 20px 15px;
+    border-bottom: 3px solid var(--royal-blue);
+    margin-bottom: 25px;
+}
+
+.school-logo {
+    display: block;
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+    margin: 0 auto 12px;
+}
+
+.school-header h1 {
+    color: var(--royal-blue);
+    font-size: 25px;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+.school-motto {
+    color: var(--cyan);
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.school-header p {
+    margin: 5px 0;
+}
+
+.school-header p:last-child {
+    font-size: 17px;
+    font-weight: bold;
+    color: var(--royal-blue);
+    margin-top: 12px;
+}
+
+.report-card {
+    background: #ffffff;
+    color: #222222;
+    padding: 25px;
+    border: 1px solid #dce3eb;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+.report-card h2 {
+    color: var(--royal-blue);
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.report-card table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.report-card th {
+    background: var(--royal-blue);
+    color: #ffffff;
+    padding: 10px;
+    text-align: left;
+}
+
+.report-card td {
+    padding: 9px;
+    border: 1px solid #dce3eb;
+}
+
+.report-card tr:nth-child(even) {
+    background: #f0f8fc;
+}
+
+.report-card .principal-remark {
+    margin-top: 25px;
+    padding: 15px;
+    background: #f0f8fc;
+    border-left: 4px solid var(--cyan);
+}
+
+
+/* =========================================
+   20. PRINT SETTINGS FOR REPORTS
+========================================= */
+
+@media print {
+    @page {
+        size: A4;
+        margin: 15mm;
+    }
+
+    body {
+        background: #ffffff !important;
+        color: #222222 !important;
+        padding-left: 0 !important;
+    }
+
+    .sidebar,
+    .main-content {
+        padding: 0 !important;
+    }
+
+    .report-card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+    }
+
+    .school-header {
+        break-inside: avoid;
+    }
+
+    .report-card table {
+        page-break-inside: auto;
+    }
+
+    .report-card tr {
+        break-inside: avoid;
+    }
+
+    .report-card th {
+        background: var(--royal-blue) !important;
+        color: white !important;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .report-card .principal-remark {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
+
+
+/* =========================================
+   21. GENERAL MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+
+    body {
+        padding-left: 115px;
+        font-size: 12px;
+    }
+
+    .sidebar {
+        width: 115px;
+        padding: 18px 7px;
+    }
+
+    .sidebar-logo {
+        margin-bottom: 22px;
+    }
+
+    .sidebar-logo img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .sidebar-logo h2 {
+        font-size: 9px;
+        line-height: 1.4;
+    }
+
+    .sidebar nav ul {
+        gap: 4px;
+    }
+
+    .sidebar nav ul li a {
+        font-size: 9px;
+        padding: 10px 5px;
+        margin: 4px 0;
+        text-align: left;
+    }
+
+    .main-content {
+        padding: 12px;
+    }
+
+    .page {
+        padding: 18px 12px;
+        border-radius: 8px;
+    }
+
+    .page h1 {
+        font-size: 19px;
+        line-height: 1.4;
+    }
+
+    .page h2 {
+        font-size: 15px;
+    }
+
+    .page h3 {
+        font-size: 13px;
+    }
+
+    .page p {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .welcome-section {
+        padding: 30px 5px;
+    }
+
+    .welcome-section h1 {
+        font-size: 20px;
+    }
+
+    #home {
+        text-align: center;
+    }
+
+    #home .welcome-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #home .welcome-section .academy-logo {
+        width: 190px;
+        height: 190px;
+        max-width: 100%;
+        object-fit: contain;
+        display: block;
+        margin: 0 auto 8px;
+    }
+
+    #home .welcome-section h1 {
+        font-size: 20px;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+
+    #home .welcome-section p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-card {
+        padding: 15px;
+        margin: 12px 0;
+    }
+
+    .primary-btn {
+        font-size: 11px;
+        padding: 10px 12px;
+    }
+
+    .student-form {
+        padding: 14px;
+    }
+
+    .student-form input,
+    .student-form select {
+        font-size: 11px;
+        padding: 10px;
+    }
+
+    table {
+        font-size: 10px;
+    }
+
+    table th,
+    table td {
+        padding: 8px 6px;
+    }
+
+    .portal-heading h1 {
+        font-size: 20px;
+    }
+
+    .dashboard-welcome {
+        padding: 20px 16px;
+    }
+
+    .dashboard-welcome h2 {
+        font-size: 19px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .dashboard-card {
+        padding: 17px;
+    }
+
+    #studentLoginArea,
+    #parentLoginArea,
+    #adminLoginArea {
+        padding: 20px 14px;
+        margin: 18px 0;
+    }
+
+    #studentDashboard .info-card,
+    #parentDashboard .info-card {
+        padding: 16px;
+    }
+
+    #studentDashboard .info-card p,
+    #parentDashboard .info-card p {
+        font-size: 12px;
+    }
+
+    #studentDashboard .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #admin h1 {
+        font-size: 21px;
+    }
+
+    #adminDashboard .dashboard-welcome {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    #adminDashboard .admin-welcome-brand {
+        gap: 11px;
+        font-size: 11px;
+        padding-bottom: 13px;
+    }
+
+    #adminDashboard .admin-dashboard-logo {
+        width: 52px;
+        height: 52px;
+        flex-basis: 52px;
+    }
+
+    #adminDashboard .admin-welcome-text h2 {
+        font-size: 19px;
+    }
+
+    #adminDashboard .admin-welcome-text p {
+        font-size: 12px;
+    }
+
+    #adminDashboard .dashboard-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    #adminDashboard .dashboard-card,
+    #adminDashboard .info-card {
+        padding: 14px;
+    }
+
+    #adminDashboard .info-card {
+        overflow-x: auto;
+    }
+
+    #adminDashboard table {
+        min-width: 600px;
+    }
+
+    #adminDashboard input,
+    #adminDashboard select,
+    #adminDashboard textarea {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    #academicRecordForm input,
+    #academicRecordForm select,
+    #academicRecordForm textarea {
+        font-size: 12px;
+    }
+
+    #academicRecordForm button {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    #studentAcademicRecords,
+    #parentAcademicRecords {
+        overflow-x: auto;
+    }
+
+    .academic-record-card {
+        padding: 14px !important;
+        overflow-x: auto;
+    }
+
+    .academic-record-card table {
+        min-width: 550px;
+    }
+
+    .report-card {
+        padding: 14px;
+        overflow-x: auto;
+    }
+
+    .school-logo {
+        width: 90px;
+        height: 90px;
+    }
+
+    .school-header h1 {
+        font-size: 19px;
+    }
+}
+
+
+/* =========================================
+   22. SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 380px) {
+
+    body {
+        padding-left: 100px;
+    }
+
+    .sidebar {
+        width: 100px;
+        padding: 15px 5px;
+    }
+
+    .sidebar nav ul li a {
+        font-size: 8px;
+        padding: 9px 4px;
+    }
+
+    .sidebar-logo h2 {
+        font-size: 8px;
+    }
+
+    .main-content {
+        padding: 8px;
+    }
+
+    .page {
+        padding: 14px 9px;
+    }
+
+    #adminDashboard .admin-welcome-brand {
+        font-size: 10px;
+    }
+
+    #adminDashboard .admin-dashboard-logo {
+        width: 45px;
+        height: 45px;
+        flex-basis: 45px;
+    }
+}
+
+
+/* =========================================
+   STUDENT DASHBOARD WELCOME PANEL
+   MATCHING ADMIN DASHBOARD DESIGN
+========================================= */
+
+#studentDashboard .dashboard-welcome {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 24px 28px;
+    margin: 20px 0 24px;
+    background: linear-gradient(120deg, var(--royal-blue), var(--cyan));
+    border-radius: 16px;
+    color: #ffffff;
+    box-shadow: 0 8px 22px rgba(57, 59, 145, 0.12);
+}
+
+/* STUDENT LOGO AND SCHOOL NAME */
+
+#studentDashboard .student-welcome-brand {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+    margin: 0;
+    padding: 0 0 17px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1.5;
+}
+
+#studentDashboard .student-dashboard-logo {
+    display: block;
+    width: 65px;
+    height: 65px;
+    flex: 0 0 65px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+/* STUDENT WELCOME MESSAGE */
+
+#studentDashboard .student-welcome-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    margin: 0;
+    padding: 0;
+}
+
+#studentDashboard .student-dashboard-label {
+    display: block;
+    color: var(--sky-blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    line-height: 1.5;
+}
+
+#studentDashboard .student-welcome-text h2 {
+    color: #ffffff;
+    font-size: 23px;
+    line-height: 1.3;
+    font-weight: 700;
+    margin: 0;
+}
+
+#studentDashboard .student-welcome-text p {
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* STUDENT DASHBOARD MOBILE VIEW */
+
+@media (max-width: 768px) {
+
+    #studentDashboard .dashboard-welcome {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    #studentDashboard .student-welcome-brand {
+        gap: 11px;
+        font-size: 11px;
+        padding-bottom: 13px;
+    }
+
+    #studentDashboard .student-dashboard-logo {
+        width: 52px;
+        height: 52px;
+        flex-basis: 52px;
+    }
+
+    #studentDashboard .student-welcome-text h2 {
+        font-size: 19px;
+    }
+
+    #studentDashboard .student-welcome-text p {
+        font-size: 12px;
+    }
+}
+
+/* VERY SMALL SCREENS */
+
+@media (max-width: 380px) {
+
+    #studentDashboard .student-welcome-brand {
+        font-size: 10px;
+    }
+
+    #studentDashboard .student-dashboard-logo {
+        width: 45px;
+        height: 45px;
+        flex-basis: 45px;
+    }
+}
+
+
+/* =================================
+   STUDENT PROFILE DESIGN
+================================= */
+
+#studentDashboard .student-profile-section {
+    margin: 25px 0;
+}
+
+#studentDashboard .student-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 16px;
+}
+
+#studentDashboard .student-section-label {
+    display: block;
+    color: var(--cyan);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 5px;
+}
+
+#studentDashboard .student-section-heading h3 {
+    color: var(--royal-blue);
+    font-size: 21px;
+    margin: 0 0 5px;
+}
+
+#studentDashboard .student-section-heading p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 0;
+}
+
+#studentDashboard .student-profile-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    flex: 0 0 45px;
+    border-radius: 12px;
+    background: #e8f8fd;
+    font-size: 22px;
+}
+
+#studentDashboard .student-profile-card {
+    background: #ffffff;
+    border: 1px solid #dcecf3;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(57, 59, 145, 0.07);
+}
+
+#studentDashboard .student-profile-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 23px;
+    background: linear-gradient(120deg, var(--royal-blue), var(--cyan));
+    color: #ffffff;
+}
+
+#studentDashboard .student-profile-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    flex: 0 0 58px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    font-size: 27px;
+}
+
+#studentDashboard .student-profile-status {
+    display: block;
+    color: var(--sky-blue);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    margin-bottom: 5px;
+}
+
+#studentDashboard .student-profile-card-heading h3 {
+    color: #ffffff;
+    font-size: 19px;
+    margin: 0 0 5px;
+    overflow-wrap: anywhere;
+}
+
+#studentDashboard .student-profile-card-heading p {
+    color: #ffffff;
+    font-size: 12px;
+    margin: 0;
+}
+
+#studentDashboard .student-profile-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    padding: 22px;
+}
+
+#studentDashboard .student-profile-detail {
+    padding: 15px;
+    background: #f5fbfe;
+    border: 1px solid #e2f0f6;
+    border-radius: 10px;
+    min-width: 0;
+}
+
+#studentDashboard .student-detail-label {
+    display: block;
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    margin-bottom: 8px;
+}
+
+#studentDashboard .student-profile-detail strong {
+    display: block;
+    color: var(--royal-blue);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    #studentDashboard .student-profile-details {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    #studentDashboard .student-profile-card-heading {
+        padding: 18px;
+    }
+
+    #studentDashboard .student-profile-avatar {
+        width: 50px;
+        height: 50px;
+        flex-basis: 50px;
+    }
+
+    #studentDashboard .student-section-heading h3 {
+        font-size: 19px;
+    }
+}
+
+/* STUDENT PROFILE DESIGN */
+
+#studentDashboard .student-profile-section {
+    margin: 25px 0;
+}
+
+#studentDashboard .student-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 16px;
+}
+
+#studentDashboard .student-section-label {
+    display: block;
+    color: #159FC5;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 5px;
+}
+
+#studentDashboard .student-section-heading h3 {
+    color: #393B91;
+    font-size: 21px;
+    margin: 0 0 5px;
+}
+
+#studentDashboard .student-section-heading p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 0;
+}
+
+#studentDashboard .student-profile-icon,
+#studentDashboard .student-profile-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+#studentDashboard .student-profile-icon {
+    width: 45px;
+    height: 45px;
+    background: #e8f8fd;
+    font-size: 22px;
+}
+
+#studentDashboard .student-profile-card {
+    background: #fff;
+    border: 1px solid #dcecf3;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(57, 59, 145, 0.07);
+}
+
+#studentDashboard .student-profile-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 23px;
+    background: linear-gradient(120deg, #393B91, #159FC5);
+    color: #fff;
+}
+
+#studentDashboard .student-profile-avatar {
+    width: 58px;
+    height: 58px;
+    flex: 0 0 58px;
+    background: rgba(255,255,255,.18);
+    border: 1px solid rgba(255,255,255,.45);
+    font-size: 27px;
+}
+
+#studentDashboard .student-profile-status {
+    color: #BDEBFA;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+#studentDashboard .student-profile-card-heading h3 {
+    color: #fff;
+    font-size: 19px;
+    margin: 5px 0;
+    overflow-wrap: anywhere;
+}
+
+#studentDashboard .student-profile-card-heading p {
+    color: #fff;
+    font-size: 12px;
+    margin: 0;
+}
+
+#studentDashboard .student-profile-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    padding: 22px;
+}
+
+#studentDashboard .student-profile-detail {
+    padding: 15px;
+    background: #f5fbfe;
+    border: 1px solid #e2f0f6;
+    border-radius: 10px;
+    min-width: 0;
+}
+
+#studentDashboard .student-detail-label {
+    display: block;
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+#studentDashboard .student-profile-detail strong {
+    display: block;
+    color: #393B91;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    #studentDashboard .student-profile-details {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================================
+   AN-NIBRĀS ONLINE MADRASAH
+   ADMIN AND STUDENT DASHBOARD DESIGN
+   ========================================= */
+
+:root {
+    --royal-blue: #393B91;
+    --sky-blue: #BDEBFA;
+    --cyan: #159FC5;
+    --white: #FFFFFF;
+    --text-dark: #26334A;
+    --text-muted: #64748B;
+    --light-blue: #F4FBFE;
+    --border-blue: #DCECF3;
+}
+
+/* =========================================
+   DASHBOARD WELCOME PANELS
+   ========================================= */
+
+.admin-dashboard-welcome,
+.student-dashboard-welcome {
+    background: linear-gradient(120deg, #393B91, #159FC5);
+    color: #FFFFFF;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 6px 20px rgba(57, 59, 145, 0.15);
+    overflow: hidden;
+}
+
+/* =========================================
+   SCHOOL BRANDING
+   ========================================= */
+
+.admin-welcome-brand,
+.student-welcome-brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.admin-dashboard-logo {
+    width: 88px;
+    height: 88px;
+    flex: 0 0 88px;
+    object-fit: contain;
+    background: #FFFFFF;
+    border-radius: 50%;
+    padding: 7px;
+}
+
+.student-dashboard-logo {
+    width: 68px;
+    height: 68px;
+    flex: 0 0 68px;
+    object-fit: contain;
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 5px;
+}
+
+.welcome-brand-text {
+    min-width: 0;
+}
+
+.welcome-brand-text h2 {
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 800;
+    margin: 0 0 5px;
+}
+
+.welcome-brand-text p {
+    color: #BDEBFA;
+    font-size: 12px;
+    margin: 0 0 7px;
+}
+
+.welcome-brand-text span {
+    display: inline-block;
+    color: #FFFFFF;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+/* =========================================
+   DASHBOARD WELCOME MESSAGE
+   ========================================= */
+
+.admin-dashboard-welcome .welcome-message,
+.student-dashboard-welcome .welcome-message {
+    margin-top: 10px;
+}
+
+.admin-dashboard-welcome .welcome-message h1,
+.student-dashboard-welcome .welcome-message h1 {
+    color: #FFFFFF;
+    font-size: 27px;
+    font-weight: 800;
+    margin: 0 0 8px;
+}
+
+.admin-dashboard-welcome .welcome-message p,
+.student-dashboard-welcome .welcome-message p {
+    color: #FFFFFF;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0;
+}
+
+/* =========================================
+   DASHBOARD GRID
+   ========================================= */
+
+#adminDashboard .dashboard-grid,
+#studentDashboard .dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 20px 0 25px;
+}
+
+#adminDashboard .dashboard-card,
+#studentDashboard .dashboard-card {
+    background: #FFFFFF;
+    border: 1px solid #DCECF3;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 4px 15px rgba(57, 59, 145, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#adminDashboard .dashboard-card:hover,
+#studentDashboard .dashboard-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(57, 59, 145, 0.12);
+}
+
+.dashboard-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background: #E8F8FD;
+    border-radius: 12px;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+#adminDashboard .dashboard-card h3,
+#studentDashboard .dashboard-card h3 {
+    color: #393B91;
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+
+#adminDashboard .dashboard-card h2 {
+    color: #159FC5;
+    font-size: 28px;
+    margin: 8px 0;
+}
+
+#adminDashboard .dashboard-card p,
+#studentDashboard .dashboard-card p {
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   STUDENT PROFILE DESIGN
+   ========================================= */
+
+#studentDashboard .student-profile-section {
+    margin: 25px 0;
+}
+
+#studentDashboard .student-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 16px;
+}
+
+#studentDashboard .student-section-label {
+    display: block;
+    color: #159FC5;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 5px;
+}
+
+#studentDashboard .student-section-heading h3 {
+    color: #393B91;
+    font-size: 21px;
+    margin: 0 0 5px;
+}
+
+#studentDashboard .student-section-heading p {
+    color: #64748B;
+    font-size: 13px;
+    margin: 0;
+}
+
+#studentDashboard .student-profile-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    flex: 0 0 45px;
+    border-radius: 12px;
+    background: #E8F8FD;
+    font-size: 22px;
+}
+
+#studentDashboard .student-profile-card {
+    background: #FFFFFF;
+    border: 1px solid #DCECF3;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(57, 59, 145, 0.07);
+}
+
+#studentDashboard .student-profile-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 23px;
+    background: linear-gradient(120deg, #393B91, #159FC5);
+    color: #FFFFFF;
+}
+
+#studentDashboard .student-profile-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    flex: 0 0 58px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    font-size: 27px;
+}
+
+#studentDashboard .student-profile-status {
+    display: block;
+    color: #BDEBFA;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    margin-bottom: 5px;
+}
+
+#studentDashboard .student-profile-card-heading h3 {
+    color: #FFFFFF;
+    font-size: 19px;
+    margin: 0 0 5px;
+    overflow-wrap: anywhere;
+}
+
+#studentDashboard .student-profile-card-heading p {
+    color: #FFFFFF;
+    font-size: 12px;
+    margin: 0;
+}
+
+#studentDashboard .student-profile-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    padding: 22px;
+}
+
+#studentDashboard .student-profile-detail {
+    padding: 15px;
+    background: #F5FBFE;
+    border: 1px solid #E2F0F6;
+    border-radius: 10px;
+    min-width: 0;
+}
+
+#studentDashboard .student-detail-label {
+    display: block;
+    color: #64748B;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    margin-bottom: 8px;
+}
+
+#studentDashboard .student-profile-detail strong {
+    display: block;
+    color: #393B91;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   ADMIN AND STUDENT INFO CARDS
+   ========================================= */
+
+#adminDashboard .info-card,
+#studentDashboard .info-card {
+    background: #FFFFFF;
+    border: 1px solid #DCECF3;
+    border-radius: 14px;
+    padding: 22px;
+    margin: 20px 0;
+    box-shadow: 0 4px 15px rgba(57, 59, 145, 0.05);
+}
+
+#adminDashboard .info-card h3,
+#studentDashboard .info-card h3 {
+    color: #393B91;
+    margin-top: 0;
+}
+
+/* =========================================
+   ADMIN TABLES
+   ========================================= */
+
+#adminDashboard .table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+#adminDashboard table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #FFFFFF;
+}
+
+#adminDashboard table th {
+    background: #393B91;
+    color: #FFFFFF;
+    padding: 13px;
+    text-align: left;
+    font-size: 13px;
+}
+
+#adminDashboard table td {
+    padding: 13px;
+    border-bottom: 1px solid #E2F0F6;
+    color: #26334A;
+    font-size: 13px;
+}
+
+#adminDashboard table tbody tr:hover {
+    background: #F4FBFE;
+}
+
+/* =========================================
+   DASHBOARD BUTTONS
+   ========================================= */
+
+#adminDashboard .primary-btn,
+#studentDashboard .primary-btn {
+    background: linear-gradient(120deg, #393B91, #159FC5);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 20px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+#adminDashboard .primary-btn:hover,
+#studentDashboard .primary-btn:hover {
+    opacity: 0.88;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 768px) {
+    #adminDashboard .dashboard-grid,
+    #studentDashboard .dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .admin-dashboard-welcome,
+    .student-dashboard-welcome {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-dashboard-welcome,
+    .student-dashboard-welcome {
+        padding: 20px;
+    }
+
+    .admin-dashboard-logo {
+        width: 65px;
+        height: 65px;
+        flex-basis: 65px;
+    }
+
+    .student-dashboard-logo {
+        width: 58px;
+        height: 58px;
+        flex-basis: 58px;
+    }
+
+    .welcome-brand-text h2 {
+        font-size: 16px;
+    }
+
+    .admin-dashboard-welcome .welcome-message h1,
+    .student-dashboard-welcome .welcome-message h1 {
+        font-size: 22px;
+    }
+
+    #studentDashboard .student-profile-details {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    #studentDashboard .student-profile-card-heading {
+        padding: 18px;
+    }
+
+    #studentDashboard .student-profile-avatar {
+        width: 50px;
+        height: 50px;
+        flex-basis: 50px;
+    }
+}
+
+@media (max-width: 380px) {
+    #adminDashboard .dashboard-grid,
+    #studentDashboard .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-welcome-brand,
+    .student-welcome-brand {
+        gap: 10px;
+    }
+
+    .welcome-brand-text h2 {
+        font-size: 14px;
+    }
+}
+
+
+/* =========================================
+   PARENT PORTAL - AN-NIBRAS BRAND DESIGN
+========================================= */
+
+:root {
+  --parent-royal-blue: #393B91;
+  --parent-sky-blue: #BDEBFA;
+  --parent-cyan: #159FC5;
+  --parent-white: #FFFFFF;
+  --parent-text-dark: #202447;
+  --parent-text-muted: #68708A;
+}
+
+/* PARENT WELCOME PANEL */
+
+.parent-dashboard-welcome {
+  background: linear-gradient(
+    120deg,
+    #393B91,
+    #159FC5
+  );
+  color: #FFFFFF;
+  padding: 35px;
+  border-radius: 18px;
+  margin-bottom: 28px;
+  box-shadow: 0 8px 24px rgba(57, 59, 145, 0.18);
+  overflow: hidden;
+}
+
+/* PARENT BRANDING */
+
+.parent-welcome-brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.parent-dashboard-logo {
+  width: 78px;
+  height: 78px;
+  object-fit: contain;
+  background: #FFFFFF;
+  padding: 7px;
+  border-radius: 14px;
+  flex-shrink: 0;
+}
+
+.parent-welcome-brand .welcome-brand-text h2 {
+  color: #FFFFFF;
+  font-size: 23px;
+  margin: 0 0 5px;
+}
+
+.parent-welcome-brand .welcome-brand-text p {
+  color: #BDEBFA;
+  font-size: 14px;
+  margin: 0 0 9px;
+}
+
+.parent-welcome-brand .welcome-brand-text span {
+  display: inline-block;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 20px;
+}
+
+/* PARENT WELCOME MESSAGE */
+
+.parent-dashboard-welcome .welcome-message {
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  padding-top: 20px;
+}
+
+.parent-dashboard-welcome .welcome-message h1 {
+  color: #FFFFFF;
+  font-size: 30px;
+  margin: 0 0 9px;
+}
+
+.parent-dashboard-welcome .welcome-message p {
+  color: #EAFBFF;
+  font-size: 15px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+/* PARENT DASHBOARD GRID */
+
+#parentDashboard .dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+#parentDashboard .dashboard-card {
+  background: #FFFFFF;
+  border: 1px solid #DCEAF5;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 5px 18px rgba(57, 59, 145, 0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#parentDashboard .dashboard-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 24px rgba(57, 59, 145, 0.13);
+  border-color: #159FC5;
+}
+
+#parentDashboard .dashboard-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: #E8F8FD;
+  border-radius: 13px;
+  font-size: 23px;
+  margin-bottom: 13px;
+}
+
+#parentDashboard .dashboard-card h3 {
+  color: #393B91;
+  font-size: 17px;
+  margin: 0 0 8px;
+}
+
+#parentDashboard .dashboard-card p {
+  color: #68708A;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* PARENT INFORMATION CARDS */
+
+#parentDashboard .info-card {
+  background: #FFFFFF;
+  border: 1px solid #DCEAF5;
+  border-left: 5px solid #159FC5;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 18px rgba(57, 59, 145, 0.06);
+}
+
+#parentDashboard .info-card h3 {
+  color: #393B91;
+  font-size: 19px;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+#parentDashboard .info-card p {
+  color: #68708A;
+  line-height: 1.8;
+  margin: 9px 0;
+}
+
+#parentDashboard .info-card strong {
+  color: #393B91;
+}
+
+/* PARENT LOGOUT BUTTON */
+
+#parentDashboard #parentLogout {
+  background: #C62828;
+  color: #FFFFFF;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#parentDashboard #parentLogout:hover {
+  background: #A51F1F;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .parent-dashboard-welcome {
+    padding: 24px 18px;
+  }
+
+  .parent-dashboard-logo {
+    width: 65px;
+    height: 65px;
+  }
+
+  .parent-welcome-brand .welcome-brand-text h2 {
+    font-size: 18px;
+  }
+
+  .parent-dashboard-welcome .welcome-message h1 {
+    font-size: 24px;
+  }
+
+  #parentDashboard .dashboard-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  #parentDashboard .dashboard-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 420px) {
+  .parent-welcome-brand {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .parent-dashboard-logo {
+    width: 55px;
+    height: 55px;
+  }
+
+  .parent-welcome-brand .welcome-brand-text h2 {
+    font-size: 16px;
+  }
+
+  .parent-welcome-brand .welcome-brand-text p {
+    font-size: 12px;
+  }
+
+  .parent-dashboard-welcome .welcome-message h1 {
+    font-size: 21px;
+  }
+}
+
+
+/* STUDENT AND PARENT DASHBOARD LOGOUT */
+.dashboard-logout-section {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #dbe5f0;
+}
+
+#studentLogout,
+#parentLogout {
+  background-color: #b42318 !important;
+  color: #ffffff !important;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#studentLogout:hover,
+#parentLogout:hover {
+  background-color: #8f1c13 !important;
+}
+
+
+/* =========================================
+   STUDENT AND PARENT DASHBOARD LOGOUT
+   FINAL POSITIONING AND STYLING
+========================================= */
+
+#studentDashboard .dashboard-logout-section,
+#parentDashboard .dashboard-logout-section {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    margin-top: 35px;
+    padding-top: 22px;
+    border-top: 1px solid #dbe5f0;
+    clear: both;
+}
+
+#studentDashboard #studentLogout,
+#parentDashboard #parentLogout {
+    display: inline-block;
+    width: auto;
+    min-width: 120px;
+    margin: 0;
+    padding: 12px 28px;
+    background: #b42318 !important;
+    color: #ffffff !important;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#studentDashboard #studentLogout:hover,
+#parentDashboard #parentLogout:hover {
+    background: #8f1c13 !important;
+    transform: translateY(-2px);
+}
+
+#studentDashboard #studentLogout:focus,
+#parentDashboard #parentLogout:focus {
+    outline: 3px solid rgba(180, 35, 24, 0.2);
+    outline-offset: 3px;
+}
+
+/* MOBILE LOGOUT POSITIONING */
+
+@media (max-width: 768px) {
+    #studentDashboard .dashboard-logout-section,
+    #parentDashboard .dashboard-logout-section {
+        margin-top: 25px;
+        padding-top: 18px;
+    }
+
+    #studentDashboard #studentLogout,
+    #parentDashboard #parentLogout {
+        min-width: 105px;
+        padding: 11px 22px;
+        font-size: 12px;
+    }
+}
+
+
+
+/* =========================================
+   AN-NIBRĀS PUBLIC HOMEPAGE – DESIGN UPGRADE
+========================================= */
+
+#home {
+    padding: 25px;
+    background: #ffffff;
+}
+
+#home .welcome-section {
+    position: relative;
+    overflow: hidden;
+    min-height: 540px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 65px 35px;
+    border: 1px solid #e1e8ef;
+    border-radius: 20px;
+    background:
+        radial-gradient(circle at 10% 10%, rgba(189, 235, 250, 0.55), transparent 30%),
+        radial-gradient(circle at 90% 90%, rgba(21, 159, 197, 0.10), transparent 30%),
+        linear-gradient(145deg, #ffffff, #f3faff);
+    box-shadow: 0 10px 35px rgba(57, 59, 145, 0.07);
+}
+
+#home .welcome-section .academy-logo {
+    width: 145px;
+    height: 145px;
+    object-fit: contain;
+    margin-bottom: 28px;
+    filter: drop-shadow(0 5px 8px rgba(57, 59, 145, 0.10));
+}
+
+#home .welcome-section h1 {
+    max-width: 750px;
+    color: var(--royal-blue);
+    font-size: clamp(27px, 4vw, 39px);
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+#home .welcome-section p {
+    max-width: 650px;
+    color: #526176;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+#home .welcome-section .primary-btn {
+    padding: 14px 27px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 5px 14px rgba(57, 59, 145, 0.18);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#home .welcome-section .primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px rgba(57, 59, 145, 0.22);
+}
+
+/* HOMEPAGE MOBILE DESIGN */
+
+@media (max-width: 768px) {
+    #home {
+        padding: 10px;
+    }
+
+    #home .welcome-section {
+        min-height: 430px;
+        padding: 35px 15px;
+        border-radius: 14px;
+    }
+
+    #home .welcome-section .academy-logo {
+        width: 135px;
+        height: 135px;
+        margin-bottom: 20px;
+    }
+
+    #home .welcome-section h1 {
+        font-size: 22px;
+        line-height: 1.5;
+    }
+
+    #home .welcome-section p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    #home .welcome-section .primary-btn {
+        padding: 12px 18px;
+        font-size: 12px;
+    }
+}
+
+/* =====================================
+   STUDENT LEARNING RESOURCES
+===================================== */
+
+#resources {
+    padding: 30px;
+    background: #ffffff;
+}
+
+#resources .section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+#resources .section-heading h1 {
+    color: var(--royal-blue);
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+#resources .section-heading p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.resource-card {
+    padding: 28px;
+    background: linear-gradient(145deg, #ffffff, #f2faff);
+    border: 1px solid #dceaf4;
+    border-left: 5px solid var(--cyan);
+    border-radius: 13px;
+    box-shadow: 0 5px 18px rgba(57, 59, 145, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(57, 59, 145, 0.12);
+}
+
+.resource-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.resource-card h2 {
+    color: var(--royal-blue);
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.resource-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.resource-card span {
+    display: inline-block;
+    padding: 7px 12px;
+    color: #087da2;
+    background: #e3f6fc;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    #resources {
+        padding: 18px 10px;
+    }
+
+    #resources .section-heading h1 {
+        font-size: 23px;
+    }
+
+    #resources .section-heading p {
+        font-size: 13px;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .resource-card {
+        padding: 22px;
+    }
+}
